@@ -44,8 +44,8 @@ Architecture: any
 Depends: ${shlibs:Depends}, ${misc:Depends}, ${perl:Depends}
         ,sudo
         ,javascript-common
-        ,libswscale8|libswscale7|libswscale6|libswscale5|libswscale4
-        ,libswresample5|libswresample4|libswresample3|libswresample2
+        ,libswscale9|libswscale8|libswscale7|libswscale6|libswscale5|libswscale4
+        ,libswresample6|libswresample5|libswresample4|libswresample3|libswresample2
         ,ffmpeg
         ,libdate-manip-perl, libmime-lite-perl, libmime-tools-perl
         ,libdbd-mysql-perl
